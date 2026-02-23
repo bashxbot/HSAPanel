@@ -24,7 +24,7 @@ export default function Layout({ children }: LayoutProps) {
     <div className="min-h-screen flex">
       <aside className="w-64 glass-sidebar fixed h-full">
         <div className="p-6">
-          <h1 className="text-2xl font-bold gradient-text">Quantum Panel</h1>
+          <h1 className="text-2xl font-bold gradient-text">HSA Panel</h1>
           <p className="text-gray-400 text-sm mt-1">Admin Dashboard</p>
         </div>
         

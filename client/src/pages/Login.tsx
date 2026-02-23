@@ -37,7 +37,7 @@ export default function Login() {
           <div className="w-20 h-20 mx-auto mb-4 rounded-full bg-gradient-to-br from-primary-500 to-purple-600 flex items-center justify-center text-4xl">
             🤖
           </div>
-          <h1 className="text-3xl font-bold gradient-text">Quantum Panel</h1>
+          <h1 className="text-3xl font-bold gradient-text">HSA Panel</h1>
           <p className="text-gray-400 mt-2">Web Admin Dashboard</p>
         </div>
         

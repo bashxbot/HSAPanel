@@ -30,7 +30,7 @@ logger.add(
 
 
 async def on_startup(bot: Bot):
-    logger.info("🚀 Starting Quantum Panel Bot...")
+    logger.info("🚀 Starting HSA Panel Bot...")
     
     await init_db()
     

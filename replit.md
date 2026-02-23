@@ -1,8 +1,8 @@
-# Quantum Panel Bot
+# HSA Panel Bot
 
 ## Overview
 
-Quantum Panel Bot is a premium Telegram bot built with Python for managing a digital products marketplace. The bot features a dual-ecosystem architecture with separate User and Admin interfaces. Users can browse products, make purchases, manage their balance, and upgrade to premium status. Admins have comprehensive tools for managing products, prices, keys/stock, resellers, credits, and other administrators. The system is designed for high performance with async operations throughout and includes caching for frequently accessed data.
+HSA Panel Bot is a premium Telegram bot built with Python for managing a digital products marketplace. The bot features a dual-ecosystem architecture with separate User and Admin interfaces. Users can browse products, make purchases, manage their balance, and upgrade to premium status. Admins have comprehensive tools for managing products, prices, keys/stock, resellers, credits, and other administrators. The system is designed for high performance with async operations throughout and includes caching for frequently accessed data.
 
 ## User Preferences
 
@@ -121,7 +121,7 @@ Required variables in `.env`:
 ## Recent Changes (December 2024)
 
 ### New Features Added:
-1. **Maintenance Mode**: Admin toggle to enable/disable maintenance mode. When active, non-admin users see a beautiful maintenance message directing them to @TeamQuantumCH channel.
+1. **Maintenance Mode**: Admin toggle to enable/disable maintenance mode. When active, non-admin users see a beautiful maintenance message directing them to @TeamHSACH channel.
 
 2. **Decimal Price Support**: Prices can now be set with decimal values (e.g., $0.25, $1.50). Balance also supports decimals.
 

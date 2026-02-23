@@ -19,7 +19,7 @@ class Templates:
     def welcome_banner() -> str:
         return """
 ╔═══════════════════════════════════╗
-║    🚀 <b>QUANTUM PANEL</b> 🚀       ║
+║    🚀 <b>HSA PANEL</b> 🚀         ║
 ║     Premium Service Center        ║
 ╚═══════════════════════════════════╝
 """
@@ -78,7 +78,7 @@ class Templates:
     @staticmethod
     def trusted_sellers(sellers: list) -> str:
         if not sellers:
-            return "🎉 <b>Official sellers of Team Quantum!</b>\n\n<i>No trusted sellers available at the moment.</i>"
+            return "🎉 <b>Official sellers of HSA Panel!</b>\n\n<i>No trusted sellers available at the moment.</i>"
         
         sellers_by_country = {}
         for seller in sellers:
@@ -87,7 +87,7 @@ class Templates:
                 sellers_by_country[country] = []
             sellers_by_country[country].append(seller)
         
-        seller_text = "🎉 <b>Official sellers of Team Quantum!</b>\n"
+        seller_text = "🎉 <b>Official sellers of HSA Panel!</b>\n"
         
         for country, country_sellers in sellers_by_country.items():
             flag = Templates.get_country_flag(country)
@@ -528,7 +528,7 @@ your experience. We'll be back shortly!</i>
 📢 <b>Stay Updated:</b>
 Join our channel for updates 👇
 
-🔗 <b>@TeamQuantumCH</b>
+🔗 <b>@HSAPanelCH</b>
 
 {Templates.DIVIDER_THIN}
 
@@ -536,7 +536,7 @@ Join our channel for updates 👇
 
 {Templates.STAR_LINE}
 
-💎 <b>Quantum Panel</b> - Premium Service
+💎 <b>HSA Panel</b> - Premium Service
 """
     
     @staticmethod

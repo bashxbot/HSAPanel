@@ -1,4 +1,4 @@
-# 🚀 Quantum Panel Bot
+# 🚀 HSA Panel Bot
 
 A lightning-fast and premium Telegram panel bot with User and Admin ecosystems.
 
