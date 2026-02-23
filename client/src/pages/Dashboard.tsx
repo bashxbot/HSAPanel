@@ -59,12 +59,15 @@ export default function Dashboard() {
       
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
         {statCards.map((card, index) => (
-          <div key={index} className="glass-card p-6 hover:scale-105 transition-transform">
-            <div className={`w-12 h-12 rounded-lg bg-gradient-to-br ${card.color} flex items-center justify-center text-2xl mb-4`}>
+          <div key={index} className="stat-card">
+            <div className={`w-12 h-12 rounded-xl bg-gradient-to-br ${card.color} flex items-center justify-center text-2xl mb-4 shadow-lg`}>
               {card.icon}
             </div>
-            <p className="text-gray-400 text-sm">{card.label}</p>
-            <p className="text-2xl font-bold text-white mt-1">{card.value}</p>
+            <p className="text-gray-400 text-sm font-medium">{card.label}</p>
+            <p className="text-3xl font-bold text-white mt-1 tracking-tight">{card.value}</p>
+            <div className="mt-4 h-1 w-full bg-white/5 rounded-full overflow-hidden">
+              <div className={`h-full bg-gradient-to-r ${card.color} opacity-50`} style={{ width: '60%' }}></div>
+            </div>
           </div>
         ))}
       </div>
